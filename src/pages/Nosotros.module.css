@@ -1,0 +1,33 @@
+.intro { padding-top: var(--space-16); }
+
+.paragraph {
+  max-width: 68ch;
+  font-size: 1.05rem;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-6);
+}
+
+.hito {
+  border-left: 3px solid var(--accent);
+  padding-left: var(--space-4);
+}
+
+.anio {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  color: var(--accent);
+  font-weight: 600;
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+@media (max-width: 860px) {
+  .timeline { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .timeline { grid-template-columns: 1fr; }
+}

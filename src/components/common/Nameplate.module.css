@@ -1,0 +1,53 @@
+/*
+  ELEMENTO FIRMA DEL SITIO
+  ------------------------
+  Inspirado en las placas de identificación remachadas de la maquinaria
+  industrial real: un rótulo grabado con un código de modelo, usado para
+  encabezar secciones. Este es el "riesgo estético" deliberado del diseño:
+  en vez de un eyebrow de texto plano, cada sección se presenta como si
+  fuera la placa de una máquina.
+*/
+
+.plate {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.4), var(--shadow-sm);
+  position: relative;
+}
+
+.plate::before,
+.plate::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--metal-300);
+  box-shadow: inset 0 0 0 1px var(--metal-700);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.plate::before { left: 6px; }
+.plate::after { right: 6px; }
+
+.code {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}

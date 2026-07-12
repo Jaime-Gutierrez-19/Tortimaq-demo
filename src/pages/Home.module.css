@@ -1,0 +1,98 @@
+.pillars { padding-block: var(--space-16); }
+
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+}
+
+.pillar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+}
+
+.pillar h3 { font-size: 1.05rem; text-transform: none; }
+.pillar p { font-size: var(--fs-small); }
+
+.moreLink {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-12);
+}
+
+.viewerLayout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.categoryCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-6);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-base) var(--ease-standard), transform var(--duration-base) var(--ease-standard);
+}
+
+.categoryCard:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.categoryName {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+
+.categoryCard p { font-size: var(--fs-small); }
+
+.categoryLink {
+  margin-top: var(--space-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.cta {
+  background: var(--bg-dark);
+  color: var(--text-inverse);
+  padding-block: var(--space-16);
+}
+
+.ctaInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.ctaInner h2 { color: var(--text-inverse); }
+.ctaInner p { color: var(--metal-300); margin-top: var(--space-3); max-width: 48ch; }
+
+@media (max-width: 960px) {
+  .pillarsGrid, .categoryGrid { grid-template-columns: 1fr 1fr; }
+  .viewerLayout { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .pillarsGrid, .categoryGrid { grid-template-columns: 1fr; }
+}

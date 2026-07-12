@@ -1,0 +1,89 @@
+/*
+  TOKENS DE DISEÑO — TORTIMAQ DEMO
+  --------------------------------
+  Paleta inspirada en placas de identificación (nameplates) de maquinaria
+  industrial: fondo claro tipo "papel de plano técnico", tinta grafito,
+  y un rojo vino de sello / rótulo grabado como acento corporativo.
+  Editable: estos valores son el único lugar que hay que tocar para
+  ajustar la marca completa.
+*/
+
+:root {
+  /* Fondos */
+  --bg-primary: #FAFAF7;      /* fondo general, casi blanco cálido */
+  --bg-secondary: #F1EFEA;    /* bloques alternos, tarjetas en reposo */
+  --bg-elevated: #FFFFFF;     /* tarjetas, formularios, modales */
+  --bg-dark: #1C1B19;         /* footer, secciones de contraste */
+
+  /* Texto */
+  --text-primary: #201F1D;    /* texto principal, grafito casi negro */
+  --text-secondary: #5C5A54;  /* texto de apoyo, descripciones */
+  --text-inverse: #F4F2ED;    /* texto sobre fondos oscuros */
+  --text-muted: #8A867C;      /* labels, metadatos, placeholders */
+
+  /* Acento corporativo (rojo vino / rótulo grabado) */
+  --accent: #7A1F2B;
+  --accent-hover: #5C1620;
+  --accent-soft: #F3E4E3;     /* fondo suave para badges/estados */
+
+  /* Metálicos de apoyo (grafito / acero) */
+  --metal-700: #46464A;
+  --metal-500: #7C7C82;
+  --metal-300: #B8B8BC;
+  --metal-100: #E4E3E1;
+
+  /* Bordes y sombras */
+  --border-subtle: #DEDAD1;
+  --border-strong: #C7C2B6;
+  --shadow-sm: 0 1px 2px rgba(28, 27, 25, 0.06);
+  --shadow-md: 0 6px 16px rgba(28, 27, 25, 0.10);
+  --shadow-lg: 0 16px 40px rgba(28, 27, 25, 0.16);
+
+  /* Botones */
+  --btn-primary-bg: var(--accent);
+  --btn-primary-bg-hover: var(--accent-hover);
+  --btn-primary-text: var(--text-inverse);
+  --btn-secondary-bg: transparent;
+  --btn-secondary-border: var(--metal-700);
+  --btn-secondary-text: var(--text-primary);
+
+  /* Tipografía
+     - Display: Oswald condensada -> evoca placas grabadas / rótulos de máquina
+     - Cuerpo: Inter -> legible, técnica, neutra
+     - Datos técnicos: IBM Plex Mono -> fichas técnicas, medidas, códigos de modelo
+  */
+  --font-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* Escala tipográfica */
+  --fs-h1: clamp(2.4rem, 4vw + 1rem, 4.2rem);
+  --fs-h2: clamp(1.8rem, 2.4vw + 1rem, 2.8rem);
+  --fs-h3: clamp(1.3rem, 1.2vw + 1rem, 1.7rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-micro: 0.75rem;
+
+  /* Espaciado (escala base 8px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Layout */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --container-max: 1240px;
+  --nav-height: 76px;
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 280ms;
+}
